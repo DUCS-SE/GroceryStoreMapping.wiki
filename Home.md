@@ -1,1 +1,3 @@
-Welcome to the GroceryStoreMapping wiki!
+# Grocery Store Mapping - Project
+
+"Description paragraph"
