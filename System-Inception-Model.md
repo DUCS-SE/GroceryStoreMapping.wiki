@@ -12,4 +12,10 @@
 ### Backlog
 | Label | User Story |
 | ----- | ---------- |
-| Shopping List | As a _Shopper_ I want to be able to make a shopping list to make it easier to keep track of items as I check what I need.
+| Shopping List | As a _Shopper_ I want to be able to make a shopping list to make it easier to keep track of items as I check what I need. |
+| Check Off Items | As a _Shopper_ I want to be able to check off items as I shop to make it easier to track them. |
+| Store Favorites List | As a _Shopper_ I want to be able to make a favorites list to easily access my stores. |
+| Walking Directions | As a _Shopper_ I want to be able to access the quickest route through the store to get my products in a time-efficient manner. |
+| Edit Product Locations | As a _Verified Shopper_ I want to be able to verify or change product locations to keep store data up-to-date. |
+| Approve Product Locations| As a _Admin_ I want to be able to approve the product location changes made by _Verified Users_. |
+| Approve Stores | As a _Admin_ I want to be able to approve new stores to be added to the database. |
