@@ -19,3 +19,19 @@
 | Edit Product Locations | As a _Verified Shopper_ I want to be able to verify or change product locations to keep store data up-to-date. |
 | Approve Product Locations| As a _Admin_ I want to be able to approve the product location changes made by _Verified Users_. |
 | Approve Stores | As a _Admin_ I want to be able to approve new stores to be added to the database. |
+
+### Use Case Diagram
+"Description of diagram"
+
+"Diagram"
+
+### Technology Plan
+
+### Risk Analysis
+
+### Effort Estimate
+#### Nominal Effort Calculation
+
+#### Effort Estimate
+
+### Initial Architecture
