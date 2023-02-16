@@ -26,11 +26,23 @@
 "Diagram"
 
 ### Technology Plan
-| Technology | Experience Rating |
-| ---------- | ----------------- |
-| Phone App Technologies |
-<td colspan=2>Phone App Technologies</td>
-| "Name" | "Rating" |
+<table>
+    <thead>
+        <tr>
+            <th>Technology</th>
+            <th>Experience Rating</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=2>Phone App</td>
+        </tr>
+        <tr>
+            <td>iOS</td>
+            <td>None</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Risk Analysis
 
