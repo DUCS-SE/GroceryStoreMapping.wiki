@@ -28,8 +28,7 @@
 ### Technology Plan
 | Technology | Experience Rating |
 | ---------- | ----------------- |
-| Phone App Technologies |
-| ---------------------- |
+| *Phone App Technologies* |
 | "Name" | "Rating" |
 
 ### Risk Analysis
