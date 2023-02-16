@@ -17,7 +17,7 @@
 | Store Favorites List | As a _Shopper_ I want to be able to make a favorites list to easily access my stores. |
 | Walking Directions | As a _Shopper_ I want to be able to access the quickest route through the store to get my products in a time-efficient manner. |
 | Edit Product Locations | As a _Verified Shopper_ I want to be able to verify or change product locations to keep store data up-to-date. |
-| Approve Product Locations| As a _Admin_ I want to be able to approve the product location changes made by _Verified Users_. |
+| Approve Product Locations| As a _Admin_ I want to be able to approve the product location changes made by _Verified Shoppers_. |
 | Approve Stores | As a _Admin_ I want to be able to approve new stores to be added to the database. |
 
 ### Use Case Diagram
@@ -29,6 +29,7 @@
 | Technology | Experience Rating |
 | ---------- | ----------------- |
 | Phone App Technologies |
+| ---------------------- |
 | "Name" | "Rating" |
 
 ### Risk Analysis
