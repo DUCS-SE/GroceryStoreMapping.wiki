@@ -28,7 +28,7 @@
 ### Use Case Diagram
 "Description of diagram"
 
-"Diagram"
+![Use Case Diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/26d4122649da189c229ba69be416ec1674a73073/Grocery%20Store%20Mapping%20Use%20Case%20Diagram.png)
 
 ### Technology Plan
 <table>
