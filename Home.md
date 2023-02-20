@@ -1,3 +1,10 @@
 # Grocery Store Mapping - Project
 
-"Description paragraph"
+## Project Description
+
+The "Grocery Store Map App" is the team project that Austin, Brayden and Cole are working on for Software Engineering class at Drury University.
+
+The "Grocery Store Map App" is a mobile app that will allow users to input their grocery lists either all at once or over time, just like a regular list. It will then allow you to pick a store of your choosing and plot out a map to give you the most time efficient course for getting all your items in a timely fashion. 
+
+## Table of Contents
+* System Inception (add link)
