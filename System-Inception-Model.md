@@ -1,5 +1,5 @@
 # Grocery Store Mapping - System Inception Model
-"Intro paragraph".
+The System Inception Model gives an overview of the "Grocery Store Map App" which is a mobile app that will allow users to input their grocery lists either all at once or over time, just like a regular list. It will then allow you to pick a store of your choosing and plot out a map to give you the most time efficient course for getting all your items in a timely fashion. The model displays initial requirements, risk analysis, technology plan, security assessment, and architecture for the system. 
 
 ## Requirements Model
 ### Product Users
