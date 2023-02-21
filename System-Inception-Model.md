@@ -50,6 +50,12 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 </table>
 
 ### Risk Analysis
+#### Business Goals
+| ID | Business Goal |
+| -- | ------------- |
+| Bus- | TBD |
+| Bus- | TBD |
+| Bus- | TBD |
 
 ### Effort Estimate
 #### Nominal Effort Calculation
