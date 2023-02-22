@@ -54,8 +54,8 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 | ID | Business Goal |
 | -- | ------------- |
 | Bus-Mkt | Create a market for grocery store mapping software. |
-| Bus-Usrs | Engage the shoppers in more efficient grocery store trips. |
-| Bus-Val | Enhance the app's value by providing helpful resources for grocery shopping. |
+| Bus-Usrs | Engage the shoppers in more efficient grocery store trips to create demand for the app. |
+| Bus-Val | Enhance the app's appeal by providing helpful resources for grocery shopping, resulting in more users and revenue. |
 
 ### Effort Estimate
 #### Nominal Effort Calculation
