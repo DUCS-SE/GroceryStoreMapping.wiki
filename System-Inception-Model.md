@@ -56,6 +56,10 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 | Tech-R-1 | Limited experience in developing mobile apps. | - | H | M |
 | Tech-R-2 | No experience retrieving or generating in-store maps. | - | H | L |
 | Tech-R-3 | No experience retrieving GPS location of user. | - | H | L |
+| Tech-R-4 | Limited experience with development tools such as Git, Markdown, and code editors. | M | H | M |
+| Tech-R-5 | Limited time to work on the project due to schedules. | M | - | - |
+| Tech-R-6 | Initial collection of store data is costly. | H | H | M |
+| Tech-R-7 | No experience with pathfinding algorithms. | - | H | L |
 
 #### Business Goals
 | ID | Business Goal |
