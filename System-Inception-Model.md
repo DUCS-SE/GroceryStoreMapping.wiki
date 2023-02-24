@@ -69,6 +69,15 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 | Bus-Rev | Generate revenue by selling grocery store product data collected by shoppers and the business to other organizations. |
 
 #### Risk Mitigation Plan
+| ID | Technical Risk | Mitigation |
+| -- | -------------- | ---------- |
+| Tech-R-1 | Limited experience in developing mobile apps. | Schedule for and work through online tutorials. |
+| Tech-R-2 | No experience retrieving or generating in-store maps. | Schedule for and work through online tutorials. |
+| Tech-R-3 | No experience retrieving GPS location of user. | Schedule for and work through online tutorials. |
+| Tech-R-4 | Limited experience with development tools such as Git, Markdown, and code editors. | Schedule time in the schedule to learn these tools using tutorials found online. |
+| Tech-R-5 | Limited time to work on the project due to schedules. | Explicitly use a calendar to plan daily schedules. Allocate specific time periods to work on the project. |
+| Tech-R-6 | Initial collection of store data is costly. | Utilize crowdsourcing and investors to lower the cost. |
+| Tech-R-7 | No experience with pathfinding algorithms. | Schedule for and work through online tutorials. |
 
 ### Effort Estimate
 #### Nominal Effort Calculation
