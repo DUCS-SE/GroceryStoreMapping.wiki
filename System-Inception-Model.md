@@ -51,6 +51,11 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 
 ### Risk Analysis
 #### Technical Risk Severity
+| ID | Technical Risk |
+| -- | -------------- |
+| Tech-R-1 | Limited experience in developing mobile apps. |
+| Tech-R-2 | No experience retrieving or generating in-store maps. |
+| Tech-R-3 | No experience retrieving GPS location of user. |
 #### Business Goals
 | ID | Business Goal |
 | -- | ------------- |
