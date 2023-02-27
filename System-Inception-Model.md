@@ -87,21 +87,21 @@ Screen/Report | Complexity | Obj Points | Notes
 View Shopping Lists | 1 | 1 | Simple   list of shopping list objects.
 View Stores | 1 | 1 | Simple   list of local stores.
 Start Shopping Trip | 3 | 3 | Includes pathfinding, product list, and   checking items off.
-Subscreens |   |   |  
+***Subscreens*** |   |   |  
 Create Shopping List | 1 | 1 | Simple   data entry screen.
 Edit Shopping List | 1 | 1 | Simple   data update screen.
 View Shopping List | 1 | 1 | Simple   data view screen.
 Add Store | 2 | 2 | Add   store from list of local stores or by searching.
 View Store | 1 | 1 | Simple   data view screen.
 Search Products | 2 | 2 | Search   available products from a store.
-Screen Total |   | 13 | Total object points for the screens.
-3GL Modules |   |   |  
+*Screen Total* |   | *13* | Total object points for the screens.
+***3GL Modules*** |   |   |  
 Server Modules | 2 | 20 | Data   handling completed on the server.
 Positioning API | 1 | 10 | Module   to retrieve accurate location data of the shopper.
 Pathfinding | 4 | 40 | Module   to calculate the most efficient walking path of a shopping trip.
 Product Data | 4 | 40 | Module   to handle store product data.
 3GL Total |   | 110 | Total object points for the 3GL Modules.
-Total Object Points |   | 123 | Total Object Points for the Project.
+**Total Object Points** |   | **123** | Total Object Points for the Project.
 
 #### Effort Estimate
 
