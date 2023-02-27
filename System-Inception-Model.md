@@ -52,7 +52,7 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 ### Risk Analysis
 #### Technical Risk Severity
 | ID | Technical Risk | Bus-Mkt | Bus-Usrs | Bus-Rev |
-| -- | -------------- | ------- | -------- | ------- |
+| -- | -------------- |:-------:|:--------:|:-------:|
 | Tech-R-1 | Limited experience in developing mobile apps. | - | H | M |
 | Tech-R-2 | No experience retrieving or generating in-store maps. | - | H | L |
 | Tech-R-3 | No experience retrieving GPS location of user. | - | H | L |
@@ -70,7 +70,7 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 
 #### Risk Mitigation Plan
 | ID | Technical Risk | Mitigation |
-| -- | -------------- | ---------- |
+| -- |:-------------- |:---------- |
 | Tech-R-1 | Limited experience in developing mobile apps. | Schedule for and work through online tutorials. |
 | Tech-R-2 | No experience retrieving or generating in-store maps. | Schedule for and work through online tutorials. |
 | Tech-R-3 | No experience retrieving GPS location of user. | Schedule for and work through online tutorials. |
@@ -83,7 +83,7 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 #### Nominal Effort Calculation
 
 Screen/Report | Complexity | Obj Points | Notes
--- | -- | -- | --
+-- |:--:|:--:| --
 View Shopping Lists | 1 | 1 | Simple   list of shopping list objects.
 View Stores | 1 | 1 | Simple   list of local stores.
 Start Shopping Trip | 3 | 3 | Includes pathfinding, product list, and   checking items off.
