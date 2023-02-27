@@ -105,4 +105,17 @@ Product Data | 4 | 40 | Module   to handle store product data.
 
 #### Effort Estimate
 
+Assumptions
+
+* Productivity (PROD)
+    + PROD estimate is nominal (13)
+    + Justification: experience with some technologies in the technology plan
+* No code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 123 object points
+* Effort Estimate in person months (PM)
+    + Effort(PM) = 123/13 = 9.5 person months
+* Effort in Calendar Schedule
+    + Project Member @ 5 hours per week
+    + 60 hours (15x4) per month on the project
+    + 3.17 months - (20 hours/person month x 9.5 person month)/ 60 hours/month
+
 ### Initial Architecture
