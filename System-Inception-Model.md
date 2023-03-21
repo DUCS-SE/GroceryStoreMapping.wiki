@@ -28,7 +28,7 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 ### Use Case Diagram
 "Description of diagram"
 
-![Use Case Diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/6a0056da4200bba92768f9b55aec0ef414759379/debugThugs%20-%20Grocery%20Store%20Mapping%20Project%20-%20Use%20Case%20Diagram.png)
+![Use Case Diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/da32a8c7fef9e2d5b84dc29e6de007abb14545ce/Grocery%20Store%20Mapping%20Project%20-%20Updated%20Use%20Case%20Diagram.png)
 
 
 ### Technology Plan
