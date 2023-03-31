@@ -5,6 +5,8 @@ Access to shoppers' personal data and admins' permissions must be thoroughly che
 
 **Ref:** [https://owasp.org/Top10/A01_2021-Broken_Access_Control/](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
 
+---
+
 **Cryptographic Failures**
 
 Sensitive data is not properly protected by encryption, allowing data to be intercepted and revealed to unauthorized individuals.
@@ -12,12 +14,16 @@ Store data and personal shopper data must be adequately encrypted to ensure the 
 
 **Ref:** [https://owasp.org/Top10/A02_2021-Cryptographic_Failures/](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/)
 
+---
+
 **Vulnerable and Outdated Components**
 
 Components are used that have publicly known vulnerabilities, allowing attacks to become very likely.
 Location data, authentication, and store data components must all be kept up-to-date to ensure no publicly known vulnerabilities are present in the project.
 
 **Ref:** [https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/](https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/)
+
+---
 
 **Security Logging and Monitoring Failures**
 
