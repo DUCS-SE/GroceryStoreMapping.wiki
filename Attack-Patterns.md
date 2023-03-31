@@ -5,8 +5,9 @@ Access to shoppers' personal data and admins' permissions must be thoroughly che
 
 **Ref:** [https://owasp.org/Top10/A01_2021-Broken_Access_Control/](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
 
-**Title**
+**Cryptographic Failures**
 
-Description.
+Sensitive data is not properly protected by encryption, allowing data to be intercepted and revealed to unauthorized individuals.
+Store data and personal shopper data must be adequately encrypted to ensure the sensitive data cannot be compromised by interceptions.
 
-**Ref:** [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
+**Ref:** [https://owasp.org/Top10/A02_2021-Cryptographic_Failures/](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/)
