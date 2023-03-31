@@ -7,15 +7,6 @@ Access to shoppers' personal data and admins' permissions must be thoroughly che
 
 ---
 
-**Cryptographic Failures**
-
-Sensitive data is not properly protected by encryption, allowing data to be intercepted and revealed to unauthorized individuals.
-Store data and personal shopper data must be adequately encrypted to ensure the sensitive data cannot be compromised by interceptions.
-
-**Ref:** [https://owasp.org/Top10/A02_2021-Cryptographic_Failures/](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/)
-
----
-
 **Vulnerable and Outdated Components**
 
 Components are used that have publicly known vulnerabilities, allowing attacks to become very likely.
@@ -31,3 +22,12 @@ Authentication, data access, and API calls are not properly logged and monitored
 Sensitive data activity must be securely monitored to ensure attacks are stopped before or soon after they happen.
 
 **Ref:** [https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/](https://owasp.org/Top10/A09_2021-Security_Logging_and_Monitoring_Failures/)
+
+---
+
+**Cryptographic Failures**
+
+Sensitive data is not properly protected by encryption, allowing data to be intercepted and revealed to unauthorized individuals.
+Store data and personal shopper data must be adequately encrypted to ensure the sensitive data cannot be compromised by interceptions.
+
+**Ref:** [https://owasp.org/Top10/A02_2021-Cryptographic_Failures/](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/)
