@@ -26,7 +26,11 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 | Label | Abuse Case Story
 | - | -
-| Web Server Attack | As a _Server Hacker_ I want to exploit a vulnerability in SmartCart to launch an attack on the back end of the app.
+| Web Server Attack | As a _Server Hacker_ I want to exploit a vulnerability in SmartCart to launch an attack on the back end of the app |
+| Insecure Design | - |
+| MySQL Injection Attack | - |
+| Vulnerable & Outdated Components | - |
+| Insecure Design | - |
 
 ## Technology Plan
 
