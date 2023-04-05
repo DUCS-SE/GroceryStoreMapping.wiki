@@ -27,7 +27,7 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 | Label | Abuse Case Story
 | - | -
 | Web Server Attack | As a _Server Hacker_ I want to exploit a vulnerability in SmartCart to launch an attack on the back end of the app |
-| Insecure Design | - |
+| Insecure Design | As a _Hacker_ I want to check for insecure design such as no limit on the number of requests for walking directions in an attempt to crash the server |
 | MySQL Injection Attack | As an _Injection Hacker_ I want to use input forms to inject scripts in the database | |
 | Vulnerable & Outdated Components | As a _Hacker_ I want to find and exploit outdated components in React Native that have compromised security  |
 
