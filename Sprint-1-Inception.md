@@ -40,7 +40,6 @@ The technology plan for the sprint indicates the technologies that will be emplo
 | Google Maps | Small Scale |
 | Apple Maps | Small Scale |
 | **Application & Web Development** |
-| HTML | Moderate |
 | Javasript | Moderate |
 | MySQL Database Manager | Small Scale |
 | Pathfinding Algorithms / Programs | None |
