@@ -51,7 +51,9 @@ The technology plan for the sprint indicates the technologies that will be emplo
 
 | Risk | Mitigation
 | - | -
-| TODO | TODO
+| Limited experience developing mobile apps | Schedule for and work through tutorials |
+| Initial collection of data is costly | Utilize crowdsourcing and investors to lower the cost |
+| No experience in pathfinding algorithms | Schedule for and work through tutorials and/ or bring in outside help |
 
 ## Architecture
 
