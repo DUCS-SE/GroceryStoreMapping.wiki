@@ -34,7 +34,7 @@ The technology plan for the sprint indicates the technologies that will be emplo
 
 | Technology | Experience Rating
 | - | -
-| TODO | TODO
+|  | TODO
 
 ## Risk Analysis
 
