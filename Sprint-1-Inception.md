@@ -34,12 +34,12 @@ The technology plan for the sprint indicates the technologies that will be emplo
 
 | Technology | Experience Rating
 | - | -
-| Phone App Technologies |
+| **Phone App Technologies** |
 | React Native | Small Scale |
-| Map Technologies |
+| **Map Technologies** |
 | Google Maps | Small Scale |
 | Apple Maps | Small Scale |
-| Application & Web Development |
+| **Application & Web Development** |
 | HTML | Moderate |
 | Javasript | Moderate |
 | MySQL Database Manager | Small Scale |
