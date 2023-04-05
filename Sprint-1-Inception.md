@@ -12,25 +12,33 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 ## Use Case Model
 
-\*The model\*
+"Model"
 
 ## Actor Details
 
-"Table"
+| Actor | Description
+| - | -
+| TODO | TODO
 
 ## Abuse Cases
 
-"Table"
+| Label | Abuse Case Story
+| - | -
+| TODO | TODO
 
 ## Technology Plan
 
 The technology plan for the sprint indicates the technologies that will be employed in the sprint.
 
-"Table"
+| Technology | Experience Rating
+| - | -
+| TODO | TODO
 
 ## Risk Analysis
 
-"Table"
+| Risk | Mitigation
+| - | -
+| TODO | TODO
 
 ## Architecture
 
