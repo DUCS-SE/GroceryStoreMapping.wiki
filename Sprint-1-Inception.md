@@ -8,7 +8,8 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 | Label | User Story
 | - | -
-| TODO | TODO
+| Date Completeness | As an _Admin_ I want to ensure the data for each store is complete enough to allow for functional shopping lists and walking directions.
+| Walking Directions | As a _Shopper_ I want to be able to access the quickest route through the store to get my products in a time-efficient manner.
 
 ## Use Case Model
 
@@ -18,7 +19,8 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 | Actor | Description
 | - | -
-| TODO | TODO
+| Shopper | Uses the software to create shopping lists and shop at stores with walking directions.
+| Admin | Verifies the accuracy of store data and approves new stores.
 
 ## Abuse Cases
 
