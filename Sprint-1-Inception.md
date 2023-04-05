@@ -13,7 +13,7 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 ## Use Case Model
 
-![sprint 1 use case model](https://github.com/DUCS-SE/GroceryStoreMapping/blob/af2f9fc30ec017b95c11d3430e3a0ceb93018477/sprint_1_use_case_model.png)
+![sprint 1 use case model](https://github.com/DUCS-SE/GroceryStoreMapping/blob/14b71464efc52eadc94ac4107e467ea472c22a0e/sprint_1_use_case_model.png)
 
 ## Actor Details
 
