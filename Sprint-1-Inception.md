@@ -55,4 +55,4 @@ The technology plan for the sprint indicates the technologies that will be emplo
 
 ## Architecture
 
-"Model"
+![architecture](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1219d13a815e0133498261775eacdd861df347d3/sprint_1_architecture.png)
