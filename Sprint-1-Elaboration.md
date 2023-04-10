@@ -1,0 +1,25 @@
+# Smart Cart - Sprint 1 Elaboration Model
+
+Sprint 1 of the Smart Cart project involves implementing walking directions for a single grocery store. This implementation will provide a minimally viable product (MVP), allowing us to explore the basic application development that will be used for the rest of the project. This page presents the Elaboration Model for the sprint.
+
+## Requirements
+
+### Backlog
+
+| Label | User Story
+| - | -
+| Date Completeness | As an _Admin_ I want to ensure the data for each store is complete enough to allow for functional shopping lists and walking directions.
+| Walking Directions | As a _Shopper_ I want to be able to access the quickest route through the store to get my products in a time-efficient manner.
+
+## Use Case Model
+
+![sprint 1 use case model](https://github.com/DUCS-SE/GroceryStoreMapping/blob/14b71464efc52eadc94ac4107e467ea472c22a0e/sprint_1_use_case_model.png)
+
+## Actor Details
+
+| Actor | Description
+| - | -
+| Shopper | Uses the software to create shopping lists and shop at stores with walking directions.
+| Admin | Verifies the accuracy of store data and approves new stores.
+
+## Requirements Analysis
