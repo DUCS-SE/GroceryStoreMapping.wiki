@@ -23,3 +23,5 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 | Admin | Verifies the accuracy of store data and approves new stores.
 
 ## Requirements Analysis
+
+## TEMPORARY - April 10 Assignment: [https://www.youtube.com/watch?v=JtiK0DOeI4A](https://www.youtube.com/watch?v=JtiK0DOeI4A)
