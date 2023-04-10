@@ -1,6 +1,6 @@
-# Smart Cart - Sprint 1 Inception Model
+# Smart Cart - Sprint 1 Elaboration Model
 
-Sprint 1 of the Smart Cart project involves implementing walking directions for a single grocery store. This implementation will provide a minimally viable product (MVP), allowing us to explore the basic application development that will be used for the rest of the project. This page presents the Elaboration Model for the sprint.
+Sprint 1 of the Smart Cart project involves implementing walking directions for a single grocery store. This implementation will provide a minimally viable product (MVP), allowing us to explore the basic application development that will be used for the rest of the project. This page presents the Inception Model for the sprint.
 
 ## Requirements
 
@@ -22,4 +22,39 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 | Shopper | Uses the software to create shopping lists and shop at stores with walking directions.
 | Admin | Verifies the accuracy of store data and approves new stores.
 
-## Requirements Analysis
+## Abuse Cases
+
+| Label | Abuse Case Story
+| - | -
+| Web Server Attack | As a _Server Hacker_ I want to exploit a vulnerability in SmartCart to launch an attack on the back end of the app |
+| Insecure Design | As a _Hacker_ I want to check for insecure design such as no limit on the number of requests for walking directions in an attempt to crash the server |
+| MySQL Injection Attack | As an _Injection Hacker_ I want to use input forms to inject scripts in the database | |
+| Vulnerable & Outdated Components | As a _Hacker_ I want to find and exploit outdated components in React Native that have compromised security  |
+
+## Technology Plan
+
+The technology plan for the sprint indicates the technologies that will be employed in the sprint.
+
+| Technology | Experience Rating
+| - | -
+| **Phone App Technologies**
+| React Native | Small Scale |
+| **Map Technologies**
+| Google Maps | Small Scale |
+| Apple Maps | Small Scale |
+| **Application & Web Development**
+| Javascript | Moderate |
+| MySQL Database Manager | Small Scale |
+| Pathfinding Algorithms / Programs | None |
+
+## Risk Analysis
+
+| Risk | Mitigation
+| - | -
+| Limited experience developing mobile apps | Schedule for and work through tutorials |
+| Initial collection of data is costly | Utilize crowdsourcing and investors to lower the cost |
+| No experience in pathfinding algorithms | Schedule for and work through tutorials and/ or bring in outside help |
+
+## Architecture
+
+![architecture](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1219d13a815e0133498261775eacdd861df347d3/sprint_1_architecture.png)
