@@ -24,4 +24,18 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 
 ## Requirements Analysis
 
+### Get Walking Directions Story
+
+_For sprint 1, we will use only store data from a single store. Obtaining data from multiple stores will be completed in later sprints._
+
+![sprint 1 sequence diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/40f1fd64a5debdb1b71e0563f1df380c2f4585ad/software_engineering_sprint_1_elaboration_uml_sequence_diagram.png)
+
+## Design
+
+### Elaboration Class Diagram
+
+### Elaboration Architecture
+
+## Sprint 1 Acceptance Plan
+
 ## TEMPORARY - April 10 Assignment: [https://www.youtube.com/watch?v=JtiK0DOeI4A](https://www.youtube.com/watch?v=JtiK0DOeI4A)
