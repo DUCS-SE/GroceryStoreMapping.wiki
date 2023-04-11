@@ -34,6 +34,8 @@ _For sprint 1, we will use only store data from a single store. Obtaining data f
 
 ### Elaboration Class Diagram
 
+![sprint 1 elaboration class diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/267324004ff62a21e9f64056a15d774d844a5de6/sprint_1_elaboration_class_diagram.png)
+
 ### Elaboration Architecture
 
 ## Sprint 1 Acceptance Plan
