@@ -38,6 +38,8 @@ _For sprint 1, we will use only store data from a single store. Obtaining data f
 
 ### Elaboration Architecture
 
+![sprint 1 elaboration architecture](https://github.com/DUCS-SE/GroceryStoreMapping/blob/8ba2de0521423c8135d19d550d310e5d83c15865/sprint_1_elaboration_architecture.png)
+
 ## Sprint 1 Acceptance Plan
 
 ## TEMPORARY - April 10 Assignment: [https://www.youtube.com/watch?v=JtiK0DOeI4A](https://www.youtube.com/watch?v=JtiK0DOeI4A)
