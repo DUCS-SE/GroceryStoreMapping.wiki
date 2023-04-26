@@ -97,6 +97,7 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Tech-R-5 | Limited time to work on the project due to schedules. | M
 | Tech-R-6 | Initial collection of store data is costly. | H
 | Tech-R-7 | No experience with pathfinding algorithms. | H
+| Tech-R-8 | Security vulnerabilities | H
 
 #### Technical Risk Severity
 | ID | Technical Risk | Bus-Rep | Bus-Usrs | Bus-Rev |
@@ -108,6 +109,7 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Tech-R-5 | Limited time to work on the project due to schedules. | M | - | - |
 | Tech-R-6 | Initial collection of store data is costly. | H | H | M |
 | Tech-R-7 | No experience with pathfinding algorithms. | - | H | L |
+| Tech-R-8 | Security vulnerabilities | H | H | L |
 
 #### Risk Mitigation Plan
 | ID | Technical Risk | Mitigation |
