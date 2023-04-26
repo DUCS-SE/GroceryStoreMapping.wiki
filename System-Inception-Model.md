@@ -160,3 +160,5 @@ Assumptions
     + 3.17 months - (20 hours/person month x 9.5 person month)/ 60 hours/month
 
 ### Initial Architecture
+
+![architecture](https://github.com/DUCS-SE/GroceryStoreMapping/blob/71bf29f5b814443ce01aba4fa83f7f442d9c5dd6/wiki/sprint_1/inception/architecture.png)
