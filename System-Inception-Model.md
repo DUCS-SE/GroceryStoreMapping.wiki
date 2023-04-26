@@ -32,23 +32,23 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 
 
 ### Technology Plan
-<table>
-    <thead>
-        <tr>
-            <th>Technology</th>
-            <th>Experience Rating</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td colspan=2>Phone App</td>
-        </tr>
-        <tr>
-            <td>iOS</td>
-            <td>None</td>
-        </tr>
-    </tbody>
-</table>
+| Technology | Experience Rating
+| - | -
+| **App Technologies**
+| iOS | None
+| Android | None
+| React Native | Small Scale
+| **Map Technologies**
+| Google Maps | None
+| OpenStreetMap | None
+| **Software Development Technologies**
+| JavaScript | Moderate
+| HTML | Moderate
+| CSS | Moderate
+| jQuery | Tutorial
+| **Server Technologies
+| Node.js | Small Scale
+| MySQL | Tutorial
 
 ### Risk Analysis
 #### Technical Risk Severity
