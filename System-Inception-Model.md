@@ -46,7 +46,7 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | HTML | Moderate
 | CSS | Moderate
 | jQuery | Tutorial
-| **Server Technologies
+| **Server Technologies**
 | Node.js | Small Scale
 | MySQL | Tutorial
 
