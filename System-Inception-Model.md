@@ -50,6 +50,14 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Node.js | Small Scale
 | MySQL | Tutorial
 
+#### Experience Rating Scale
+| Rating Value | Description
+| - | -
+| None | No experience using the technology.
+| Tutorial | Have worked through tutorials on the technology or have used the technology in a class.
+| Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology.
+| Moderate | Have used the technology in more that one class or have used in some job.
+
 ### Risk Analysis
 #### Technical Risk Severity
 | ID | Technical Risk | Bus-Mkt | Bus-Usrs | Bus-Rev |
