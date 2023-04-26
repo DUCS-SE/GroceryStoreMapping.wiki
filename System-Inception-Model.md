@@ -26,7 +26,7 @@ The System Inception Model gives an overview of the "Grocery Store Map App" whic
 | Prevent Unverified Data Changing | As an _Admin_ I want to ensure that only _Admins_ and _Verified Shoppers_ have the ability to change store data. |
 
 ### Use Case Diagram
-"Description of diagram"
+This diagram provides an overview of the Smart Cart requirements model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
 
 ![Use Case Diagram](https://github.com/DUCS-SE/GroceryStoreMapping/blob/71bf29f5b814443ce01aba4fa83f7f442d9c5dd6/wiki/system_inception_model/use_case.png)
 
