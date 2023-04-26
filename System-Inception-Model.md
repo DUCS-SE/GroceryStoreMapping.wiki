@@ -121,6 +121,7 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Tech-R-5 | Limited time to work on the project due to schedules. | Explicitly use a calendar to plan daily schedules. Allocate specific time periods to work on the project. |
 | Tech-R-6 | Initial collection of store data is costly. | Utilize crowdsourcing and investors to lower the cost. |
 | Tech-R-7 | No experience with pathfinding algorithms. | Schedule for and work through online tutorials or hire outside help. |
+| Tech-R-8 | Security vulnerabilities | Schedule for and work through online research or hire outside security employees. |
 
 ### Effort Estimate
 #### Nominal Effort Calculation
