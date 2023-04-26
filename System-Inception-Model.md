@@ -87,8 +87,19 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Moderate | M
 | Low | L
 
+#### Technical Risks
+| ID | Technical Risk | Likelihood
+| - | - | -
+| Tech-R-1 | Limited experience in developing mobile apps. | H
+| Tech-R-2 | No experience retrieving or generating in-store maps. | H
+| Tech-R-3 | No experience retrieving GPS location of user. | H
+| Tech-R-4 | Limited experience with development tools such as Git, Markdown, and code editors. | M
+| Tech-R-5 | Limited time to work on the project due to schedules. | M
+| Tech-R-6 | Initial collection of store data is costly. | H
+| Tech-R-7 | No experience with pathfinding algorithms. | H
+
 #### Technical Risk Severity
-| ID | Technical Risk | Bus-Mkt | Bus-Usrs | Bus-Rev |
+| ID | Technical Risk | Bus-Rep | Bus-Usrs | Bus-Rev |
 |:-- | -------------- |:-------:|:--------:|:-------:|
 | Tech-R-1 | Limited experience in developing mobile apps. | - | H | M |
 | Tech-R-2 | No experience retrieving or generating in-store maps. | - | H | L |
@@ -97,13 +108,6 @@ This diagram provides an overview of the Smart Cart requirements model. Function
 | Tech-R-5 | Limited time to work on the project due to schedules. | M | - | - |
 | Tech-R-6 | Initial collection of store data is costly. | H | H | M |
 | Tech-R-7 | No experience with pathfinding algorithms. | - | H | L |
-
-#### Business Goals
-| ID | Business Goal |
-|:-- | ------------- |
-| Bus-Mkt | Create a market for grocery store mapping software. |
-| Bus-Usrs | Engage the shoppers in more efficient grocery store trips to create demand for the app. |
-| Bus-Rev | Generate revenue by selling grocery store product data collected by shoppers and the business to other organizations. |
 
 #### Risk Mitigation Plan
 | ID | Technical Risk | Mitigation |
