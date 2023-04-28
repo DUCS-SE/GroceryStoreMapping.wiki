@@ -9,7 +9,7 @@ The "Grocery Store Map App" is a mobile app that will allow users to input their
 ## Table of Contents
 * [System Inception Model](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/System-Inception-Model)
 * [Attack Patterns](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/Attack-Patterns)
+* [Sprint 1 Inception](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/Sprint-1-Inception)
 * [Sprint 1 Construction](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/Sprint-1-Construction)
 * [Sprint 1 Elaboration](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/Sprint-1-Elaboration)
-* [Sprint 1 Inception](https://github.com/DUCS-SE/GroceryStoreMapping/wiki/Sprint-1-Inception)
 
