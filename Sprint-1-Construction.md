@@ -43,3 +43,16 @@ The data for a single store and shopping list will be stored directly on the Sma
 ### Integration Test Plan
 
 ### Acceptance Test Plan
+#### Functionality Tested
+_Walking Directions Use Case_
+
+Sprint 1 should include the following functionality of the Walking Directions use case:
+
+* The store product and location data of one store should be stored on the Smart Cart server.
+* The shopping list screen should appear on the app with one predetermined list of products.
+* The walking directions for the shopping list should be displayed when starting a trip.
+* The shopper should be able to successfully check off products while shopping.
+* The app should run on the latest versions of Android and iOS.
+
+#### Testing Methodology
+An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. Most of the functionalities can be verified by visual inspection. The user's location should be accurately shown while walking through the store.
