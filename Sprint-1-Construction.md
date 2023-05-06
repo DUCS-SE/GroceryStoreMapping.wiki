@@ -51,6 +51,17 @@ The data for a single store and shopping list will be stored directly on the Sma
 | UT-8 | Pathfinding | The pathfinding algorithm used for walking directions should be tested by comparing it to a manually defined scenario.
 
 ### Integration Test Plan
+| ID | Objective | Description | Expected Result
+| - | - | - | -
+| IT-1 | Check the component link between the Smart Cart app and trips. | Connect the app to trips based on shopping lists. | Shopping lists should be able to create a trip.
+| IT-2 | Check the component link between trips and paths. | Connect trips to a path using the pathfinding algorithm. | Trips should have a path associated with it.
+| IT-3 | Check the component link between trips and products. | Connect trips to a list of products from the shopping list. | Trips should contain a list of products.
+| IT-4 | Check the component link between trips and stores. | Connect trips to the store that contains the shopping list products. | Trips should be associated with a store.
+| IT-5 | Check the component link between stores and products. | Connect stores to a list of products they have. | Stores should have a list of products that can be purchased.
+| IT-6 | Check the component link between stores and maps. | Connect stores to the map data they are associated with. | Stores should have map data associated with them.
+| IT-7 | Check the API link between the client and the Google Maps API. | Obtain shopper location data. | The client should update the shopper's location during a shopping trip.
+| IT-8 | Check the API link between the client and the Smart Cart service API. | Obtain store, product, and trip data. | The client should be able to get accurate store product and map information.
+| IT-9 | Check the UI link between the shopping list and the trip page. | Start a shopping trip from the shopping list page. | Clicking on the start trip button on the shopping list page should lead to the shopping trip page.
 
 ### Acceptance Test Plan
 #### Functionality Tested
