@@ -23,3 +23,20 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 ## Design
 ### Class Design (Bridge Structural Design, Façade Structural Design)
 ![sprint 1 construction class](https://github.com/DUCS-SE/GroceryStoreMapping/blob/7d73c6f1ce03fc25c25c7d1b3268cb1fb56a096d/wiki/sprint_1/construction/class.png)
+
+## User Interface Design
+![sprint 1 construction ui shopping list](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/ui_shopping_list.png)
+![sprint 1 construction ui walking directions](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/ui_walking_directions.png)
+
+## Data Design
+![sprint 1 construction data](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/data.png)
+
+## Component and Deployment Design (Decomposition)
+![sprint 1 construction decomposition](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/decomposition.png)
+
+## Test Planning
+### Unit Test Plan
+
+### Integration Test Plan
+
+### Acceptance Test Plan
