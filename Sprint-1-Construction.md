@@ -39,6 +39,16 @@ The data for a single store and shopping list will be stored directly on the Sma
 
 ## Test Planning
 ### Unit Test Plan
+| ID | Name | Description
+| - | - | -
+| UT-1 | Path and Trip Products | The list of products in a path should be the same list as the linked trip.
+| UT-2 | Product Subset | The product list of a trip should be a subset of the products in the linked store.
+| UT-3 | Trip and Map Store | The `getStore` method of a trip and the `getStore` method of the map returned by the `getMap` method of a trip should point to the same store.
+| UT-4 | Shopper Location Bounds | The location data of a shopper during a trip should always fall within the bounds of the store's map data.
+| UT-5 | Product Location Bounds | The location data of a product should always fall within the bounds of its store's map data.
+| UT-6 | Product Price | The price of a product should always be positive.
+| UT-7 | Check Off Products | The functionality of checking off items should be tested by comparing it to a manually defined scenario.
+| UT-8 | Pathfinding | The pathfinding algorithm used for walking directions should be tested by comparing it to a manually defined scenario.
 
 ### Integration Test Plan
 
