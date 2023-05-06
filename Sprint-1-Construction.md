@@ -30,6 +30,8 @@ Sprint 1 of the Smart Cart project involves implementing walking directions for 
 ![sprint 1 construction ui walking directions](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/ui_walking_directions.png)
 
 ## Data Design
+The data for a single store and shopping list will be stored directly on the Smart Cart server. In later sprints, this data will be stored on the server in a MySQL database.
+
 ![sprint 1 construction data](https://github.com/DUCS-SE/GroceryStoreMapping/blob/1f9d3aef8aa3d08b1d88701e046f67a3b1ce5802/wiki/sprint_1/construction/data.png)
 
 ## Component and Deployment Design (Decomposition)
